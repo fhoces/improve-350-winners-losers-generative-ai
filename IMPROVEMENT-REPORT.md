@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Study | Winners and Losers of Generative AI: Early Evidence of Shifts in Freelancer Demand |
-| Authors | Ole Teutloff, Johanna Einsiedler, Otto Kassi, Fabian Braesemann, Pamela Mishkin and R. Maria del Rio-Chanona, Journal of Economic Behavior and Organization, 2025 |
+| Authors | Ole Teutloff, Johanna Einsiedler, Otto Kässi, Fabian Braesemann, Pamela Mishkin and R. Maria del Rio-Chanona, Journal of Economic Behavior and Organization, 2025 |
 | Version used | The published article (online January 2025) and its online appendix |
 | Census score before | 3 of 7: method described in detail; no code or data published |
 | Census score after | 4 of 7: code exists, but the postings cannot be shared, so it cannot be run to the paper's result; mark "our code" |

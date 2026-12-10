@@ -1,6 +1,6 @@
 # What the authors published
 
-Ole Teutloff, Johanna Einsiedler, Otto Kassi, Fabian Braesemann, Pamela Mishkin and R. Maria del Rio-Chanona,
+Ole Teutloff, Johanna Einsiedler, Otto Kässi, Fabian Braesemann, Pamela Mishkin and R. Maria del Rio-Chanona,
 "Winners and Losers of Generative AI: Early Evidence of Shifts in Freelancer Demand", Journal of Economic Behavior and
 Organization, 2025 (doi 10.1016/j.jebo.2024.106845).
 
