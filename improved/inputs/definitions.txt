@@ -1,0 +1,6 @@
+The three categories as printed in the paper (Section 2.4, page 5 to 6 of the journal PDF) and in Appendix B (page 3 of the online appendix).
+The prompt actually sent (prompt.txt) words them differently ("A college educated person" where these say "A non-expert person"). Kept as printed, not reconciled.
+
+Substitutable: A non-expert person can use Large Language Models to complete these tasks with a similar level of quality without the help of an expert.
+Complementary: A non-expert cannot use Large Language Models to complete these tasks without significantly compromising the quality of execution. However, an expert freelancer can use Large Language models to reduce the time it takes them to complete these tasks by at least half and without significantly compromising quality.
+Unaffected: While non-experts and experts may be able to use Large Language Models to help in these tasks, Large Language Models can only provide limited help. In other words, having access to a large language model will not reduce the time it takes an expert freelancer to complete the job by more than half.

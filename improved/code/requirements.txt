@@ -1,0 +1,14 @@
+# Python packages for 01_cluster.py and 02_label_requests.py.
+# The paper names BERTopic, all-MiniLM-L6-v2, UMAP and HDBSCAN but no versions. It cites the BERTopic documentation of 2024.
+# These pins are chosen from memory of releases of early 2024 and were NOT checked against a package index (no network in
+# this build). Check them before installing; a different version can change the default UMAP and outlier settings.
+bertopic==0.16.0
+sentence-transformers==2.3.1
+umap-learn==0.5.5
+hdbscan==0.8.33
+scikit-learn==1.3.2
+pandas==2.1.4
+numpy==1.26.3
+# Also never executed: the BERTopic calls in 01_cluster.py were written from memory of the library's interface and only
+# compile-checked: reduce_outliers(docs, topics, strategy=, embeddings=), update_topics(docs, topics=, top_n_words=),
+# hierarchical_topics(docs) and the list of (word, score) pairs returned by get_topic. Expect first failures there.

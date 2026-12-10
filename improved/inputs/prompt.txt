@@ -1,0 +1,89 @@
+%% Source: online appendix (mmc1) of Teutloff et al. (2025), Appendix B, pages 4 to 5, "the final prompt text used to classify all 286 skill clusters with the GPT-4o API".
+%% Typed from a render of those pages (PDF sha256 bea346c842a5c58368243a267f5d86dc03e2563c35e0834ab6d7557567ce6a57), character for character, typos kept.
+%% Lines starting with %% are notes, stripped by 02_label_requests.py; nothing else is changed.
+%% The text is a Python format template: {top_skills} and {freq_skills} are filled; doubled braces become single braces.
+%% Line breaks follow the printed box. Whether they were in the authors' string or come from typesetting is not stated.
+%% Quote marks are typed as straight quotes; the typewriter font of the PDF draws them curved.
+# Task: I will give you information about a project for a freelancer delimited by triple backticks.
+# I will include a important skills and frequent skills required for this project.
+
+# Your task is to classify this project into one of the following three option. When classifying consider
+Large Language Models without visual, video, or image capabilities or ad-ons.
+
+# Categories.
+
+- 'A': A college educated person can use Large Language Models to complete these tasks with similar level
+of quality without the help of an expert.
+
+- 'B': A general college educated person cannot use Large Language Models to complete these tasks without
+significantly compromising the quality of execution. However, an expert freelancer or a college education
+person with some expertise in the task can use Large Language models to reduce the time it takes them to
+complete these tasks by at least half and without a significant loss in quality.
+
+- 'C': While non-experts and experts may be able use Large Language Models to help in these tasks, Large
+Language Models can only provide limited help. In other words, having access to a large language model
+will not reduce the time it takes an expert freelancer to complete the job by more than a half.
+
+Example 1
+- Important Skills: english spelling,  proofreading, blog-article, content-writing, creative-writing,
+article-writing
+- Frequent Skills:  writing, editing, copy editing
+{{reasoning: Large language models excel in content writing, editing and proofreading. Moreover, LLMs can
+write in different styles and genres and are creative with high temperature. Therefore, a person with
+college education can use ChatGPT to write articles, copy-edit, and proofread to similar level of quality
+without the help of an expert.
+category: A}}
+
+Example 2
+- Important Skills: translation-english-french, written, spanish, dutch, localization
+- Frequent Skills: writing, translation, copywriting
+{{reasoning: Large language models excel in language translation and are also very good in language
+localization across different countries and regions' styles. LLMs are also excellent in copy writing
+and general writing.  Therefore, a person with college education can use ChatGPT to copy-edit, proofread,
+and/or perform translations with similar level of quality without the help of an expert.
+category: A}}
+
+Example 3
+- Important Skills: data-science, numpy, quantitative-analysis, statistical
+- Frequent Skills: python, software-writing, pandas
+{{reasoning: Large language models can assist in coding, particularly for popular languages such as
+python. Moreover while LLMs are not good in mathematical reasoning, LLMs do have a good knowledge of
+statistical techniques and data science tools that can be practical. Therefore a college educated
+person can use LLMs to complete this task and thereby reduce the time required by roughly half.
+category: B}}
+
+Example 4
+- Important Skills: community relations, press distribution, media pitches, content-writing,
+b2b-marketing, legal
+- Frequent Skills: media-relations, public-relations, science
+{{reasoning: Large language models can assist in content writing and drafting press releases and media
+pitches. LLMs have a good understanding of science and humanities and can aid an expert. However, LLMs
+cannot build community or public relations nor can they fully substitute expert knowledge in science and
+humanities. Therefore one can only use LLMs to reduce the time it takes to complete this task by roughly
+half.
+category: B}}
+
+Example 5
+- Important Skills: instagram, social-media-content-creation, Pinterest, tiktok, art
+- Frequent Skills: video editing, illustration, graphic design
+{{reasoning: While Large Language Models may help in writing some social media posts, without image and
+video capabilities the help they can give for instragram and tiktok content creation is very limited.
+Therefore they can only offer limited help to humans in this project.
+category: C}}
+
+Example 6
+- Important Skills: telemarketing, voice acting, appointment setting, british english accent'
+- Frequent Skills: cold calling, customer support, blog writing
+{{reasoning: Large Language Models do not have any voice capabilities needed for telemarketing, cold
+calling, voice acting, etc. Although they can help in some script writing this would only reduce the
+work load by a very small amount of time. Therefore they can only offer limited help to humans in this
+project.
+category: C}}
+
+ Response Format: Please provide your response in JSON format including the category and reasoning for
+ your classification:
+
+{{'reasoning': <reasoning>, 'category': <A/B/C>}}
+
+- Important words: {top_skills}
+- Frequent skills: {freq_skills}

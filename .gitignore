@@ -1,0 +1,8 @@
+improved/out/
+improved/test/out_made_up/
+improved/test/MADE_UP_*
+__pycache__/
+data/
+*.parquet
+*.zip
+*.pdf
