@@ -5,8 +5,8 @@
 | Study | Winners and Losers of Generative AI: Early Evidence of Shifts in Freelancer Demand |
 | Authors | Ole Teutloff, Johanna Einsiedler, Otto Kässi, Fabian Braesemann, Pamela Mishkin and R. Maria del Rio-Chanona, Journal of Economic Behavior and Organization, 2025 |
 | Version used | The published article (online January 2025) and its online appendix |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code exists, but the postings cannot be shared, so it cannot be run to the paper's result; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code exists, but the postings cannot be shared, so it cannot be run to the paper's result; mark "our code" |
 | Date | 9 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 7.38 dollars at list prices (writing the code and its test 5.44; search for materials, advice and checks 1.94). Writing the improvement plan cost 2.92 more |
@@ -16,7 +16,7 @@ The authors published no code and cannot share their data. This repository adds 
 online appendix, for the chain to the main output: Table 2, model (1), where weekly postings for skill clusters that
 generative AI can substitute fell by about 24 percent (coefficient -0.28) against unaffected clusters after ChatGPT's
 launch. It covers the clustering of skills, the labelling requests to the model, the cluster-week panel and the
-regressions. It has run only on made-up data. The score rises from 3 to 4 of 7.
+regressions. It has run only on made-up data. The score rises from 2 to 3 of 6.
 
 ## 2. What the authors published
 The article and its online appendix, which prints the labelling prompt. No code; the data statement says the authors may
